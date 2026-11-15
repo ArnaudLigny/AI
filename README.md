@@ -34,7 +34,7 @@ cp -r skills/parallel-worktrees ~/.claude/skills/
 
 ## Configuration VS Code
 
-[.vscode/settings.json](.vscode/settings.json) personnalise le titre de la fenêtre (`window.title`) pour y faire apparaître « AI » : la fenêtre de ce dépôt se repère ainsi facilement parmi les autres projets ouverts.
+[.vscode/settings.json](.vscode/settings.json) personnalise le titre de la fenêtre (`window.title`) pour y faire apparaître le nom du dépôt et la branche courante (`${activeRepositoryName}`, `${activeRepositoryBranchName}`) : la fenêtre de ce dépôt se repère ainsi facilement parmi les autres projets ouverts, et l'on voit d'un coup d'œil sur quelle branche on travaille.
 
 ## Licence
 

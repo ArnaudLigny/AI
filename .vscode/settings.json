@@ -1,3 +1,3 @@
 {
-    "window.title": "${dirty}${activeEditorShort}${separator}AI${separator}${profileName}${separator}${appName}"
+    "window.title": "${dirty}${activeEditorShort}${separator}${activeRepositoryName}${separator}${activeRepositoryBranchName}${separator}${profileName}"
 }
