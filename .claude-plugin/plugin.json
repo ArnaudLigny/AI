@@ -1,0 +1,10 @@
+{
+  "name": "ai",
+  "description": "Skills, agents et commandes d'Arnaud Ligny",
+  "version": "0.1.0",
+  "author": {
+    "name": "Arnaud Ligny"
+  },
+  "repository": "https://github.com/ArnaudLigny/AI",
+  "license": "EUPL-1.2"
+}
