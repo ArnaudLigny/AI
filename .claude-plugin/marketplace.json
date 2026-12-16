@@ -1,0 +1,17 @@
+{
+  "name": "arnaudligny",
+  "owner": {
+    "name": "Arnaud Ligny"
+  },
+  "metadata": {
+    "description": "Mes outils AI pour Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "ai",
+      "source": "./",
+      "description": "Skills, agents et commandes d'Arnaud Ligny",
+      "version": "0.1.0"
+    }
+  ]
+}
